@@ -1,0 +1,4 @@
+Model,Best Alpha,Test R2,MAE,RMSE
+Linear Regression,N/A,0.993,20.16,24.7
+Ridge Regression,0.01,0.993,20.16,24.7
+Lasso Regression,0.1,0.993,20.11,24.65
